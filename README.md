@@ -1,6 +1,5 @@
 # 📊 Üretim Hattı Günlük Çıktı & KPI Analizi
 
-> **Seviye:** 🟢 Başlangıç
 > **Alan:** Veri Analizi · Üretim Planlama · Endüstri Mühendisliği
 > **Araçlar:** Python · pandas · matplotlib
 
